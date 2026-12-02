@@ -1,0 +1,25 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\jadyn\AppData\Local\Programs\Python\Python312\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\jadyn\5303-Database-Field-Guide\assignments\standardizing_api_responses
+plugins: anyio-4.16.0
+collecting ... collected 10 items
+
+tests/api_test.py::test_limit PASSED                                     [ 10%]
+tests/api_test.py::test_offset PASSED                                    [ 20%]
+tests/api_test.py::test_beyond PASSED                                    [ 30%]
+tests/api_test.py::test_404 PASSED                                       [ 40%]
+tests/api_test.py::test_bad_page PASSED                                  [ 50%]
+tests/api_test.py::test_products_standard_format PASSED                  [ 60%]
+tests/api_test.py::test_search_total_size PASSED                         [ 70%]
+tests/api_test.py::test_one_product_is_dict PASSED                       [ 80%]
+tests/api_test.py::test_create_then_duplicate_customer PASSED            [ 90%]
+tests/api_test.py::test_invalid_body PASSED                              [100%]
+
+============================== warnings summary ===============================
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\site-packages\fastapi\testclient.py:1
+  C:\Users\jadyn\AppData\Local\Programs\Python\Python312\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 10 passed, 1 warning in 1.63s ========================
